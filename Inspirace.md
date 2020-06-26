@@ -1,0 +1,1 @@
+https://github.com/ludekvesely/szz-2015/wiki/
